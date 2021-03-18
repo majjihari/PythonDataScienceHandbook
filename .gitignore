@@ -76,7 +76,6 @@ target/
 celerybeat-schedule
 
 # dotenv
-.env
 
 # virtualenv
 venv/
@@ -100,3 +99,5 @@ notebooks/gistemp250.nc
 notebooks/marathon-data.csv
 notebooks/my_figure.png
 notebooks/hello.png
+config.bat
+node_modules
